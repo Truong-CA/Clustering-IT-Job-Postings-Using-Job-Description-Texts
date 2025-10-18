@@ -1,4 +1,3 @@
-
 a ha
 a-lô
 ai
@@ -11,9 +10,10 @@ bao giờ
 bao lâu
 bao nhiêu
 bao nả
+chịu
+
 bay biến
 biết
-biết 
 biết bao
 biết bao nhiêu
 biết chừng nào
@@ -46,6 +46,98 @@ bất thình lình
 bất tử
 bất đồ
 bấy
+
+ai
+biết
+bài
+bác
+bản
+bằng
+bị
+bộ
+cao
+cho
+chuyện
+chính
+chú
+chắc
+chỉ
+con
+cuộc
+còn
+có
+cùng
+căn
+cơ
+cả
+cần
+do
+duy
+gì
+hỏi
+khác
+không
+làm
+lên
+lại
+lớn
+muốn
+mà
+một
+mới
+ngoài
+ngày
+người
+nhà
+nhất
+nhận
+nên
+nói
+nền
+phỏng
+qua
+quyết
+quá
+quả
+ra
+riêng
+sao
+bao gồm
+so
+sạch
+sắp
+nhằm 
+số
+sự
+nhằm 
+công
+cụ
+thể 
+nâng
+hiệu 
+hoạt động 
+thanh
+theo
+thường
+thế
+tập đoàn
+tại
+tấn
+từ
+việc
+vào
+với
+ý
+đi
+điều
+để
+mới
+việc 
+nhất cao
+biết 
+làm 
+theo 
+số
 bấy chầy
 bấy chừ
 bấy giờ
@@ -80,10 +172,10 @@ bởi thế
 bởi vì
 bởi vậy
 bức
+cao
 cha
 cha chả
 chao ôi
-chịu
 chiếc
 cho
 cho nên
@@ -101,6 +193,7 @@ chung quy lại
 chuyện
 chành chạnh
 chí chết
+chính
 chính là
 chính thị
 chùn chùn
@@ -178,7 +271,6 @@ cật lực
 cật sức
 cậu
 cổ lai
-cụ thể 
 của
 cứ
 cứ việc
@@ -206,9 +298,7 @@ em
 giữa
 gì
 hay
-hiệu 
 hoàn toàn
-hoạt động 
 hoặc
 hơn
 hầu hết
@@ -219,7 +309,7 @@ khác
 không
 luôn
 là
-làm 
+làm
 lên
 lúc
 lại
@@ -282,7 +372,7 @@ như vậy
 nhưng
 nhưng mà
 nhược bằng
-nhất cao
+nhất
 nhất loạt
 nhất luật
 nhất mực
@@ -295,7 +385,6 @@ nhất tề
 nhất đán
 nhất định
 nhận
-nhằm 
 nhỉ
 nhỡ ra
 những
@@ -339,6 +428,7 @@ phứt
 qua
 qua quít
 qua quýt
+quyết
 quyết nhiên
 quyển
 quá
@@ -352,11 +442,11 @@ quá đỗi
 quá độ
 quá ư
 quý hồ
-quả
 quả là
 quả tang
 quả thật
 quả tình
+nhằm
 quả vậy
 quả đúng
 ra
@@ -365,6 +455,7 @@ ra sao
 ra trò
 ren rén
 riu ríu
+riêng
 riệt
 rày
 ráo
@@ -392,11 +483,11 @@ so
 song le
 suýt
 sì
-số
 sạch
 sất
 sắp
 sẽ
+số
 số là
 sốt sột
 sở dĩ
@@ -404,8 +495,8 @@ sự
 tanh
 tha hồ
 than ôi
+thanh
 theo
-theo 
 thi thoảng
 thoạt
 thoạt nhiên
@@ -522,7 +613,7 @@ tự vì
 tựu trung
 veo
 veo veo
-việc 
+việc
 vung thiên địa
 vung tàn tán
 vung tán tàn
@@ -566,8 +657,6 @@ xoành xoạch
 xoét
 xoẳn
 xoẹt
-xuất kì bất ý
-xuất kỳ bất ý
 xuể
 xuống
 xăm xúi
